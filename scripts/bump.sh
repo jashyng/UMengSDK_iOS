@@ -101,6 +101,6 @@ cat <<EOF
   git -C "$repository_root" commit -m "Bump UMCommon to $umcommon_version (UMDevice $umdevice_version)"
   git -C "$repository_root" push origin main
   git -C "$repository_root" tag $umcommon_version && git -C "$repository_root" push origin $umcommon_version
-  gh release create $umcommon_version --repo jashanyng/UMengSDK_iOS --title $umcommon_version \\
+  gh release create $umcommon_version --repo jashyng/UMengSDK_iOS --title $umcommon_version \\
     --notes "UMCommon $umcommon_version，随附 UMDevice $umdevice_version。"
 EOF

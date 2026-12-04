@@ -18,14 +18,14 @@
 ## 文档
 
 - 使用与维护说明：[`README.md`](README.md)；版本对照：[`CHANGELOG.md`](CHANGELOG.md)。
-- 修改 CI 工作流、脚本安全或通用治理时读取：[`../tech-specs/common/README.md`](../tech-specs/common/README.md)（本机缺失回退 GitHub `jashanyng/tech-specs` 同路径）。
+- 修改 CI 工作流、脚本安全或通用治理时读取：[`../tech-specs/common/README.md`](../tech-specs/common/README.md)（本机缺失回退 GitHub `jashyng/tech-specs` 同路径）。
 - 文档与 Agent 规则使用简体中文；代码、命令、路径与标识符保持原样。
 
 ## Agent skills
 
 ### Issue tracker
 
-本仓库的 Issue、规格说明与 Wayfinder 地图托管于 GitHub Issues（`jashanyng/UMengSDK_iOS`），通过 `gh` CLI 操作，不将外部 PR 作为分流入口（`**PRs as a request surface: no.**`）。详见 [`docs/agents/issue-tracker.md`](docs/agents/issue-tracker.md)。
+本仓库的 Issue、规格说明与 Wayfinder 地图托管于 GitHub Issues（`jashyng/UMengSDK_iOS`），通过 `gh` CLI 操作，不将外部 PR 作为分流入口（`**PRs as a request surface: no.**`）。详见 [`docs/agents/issue-tracker.md`](docs/agents/issue-tracker.md)。
 
 ### Triage labels
 

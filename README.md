@@ -23,7 +23,7 @@
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/jashanyng/UMengSDK_iOS.git", exact: "7.7.0")
+    .package(url: "https://github.com/jashyng/UMengSDK_iOS.git", exact: "7.7.0")
 ],
 targets: [
     .target(name: "App", dependencies: [
@@ -32,7 +32,7 @@ targets: [
 ]
 ```
 
-Xcode 工程：File → Add Package Dependencies…，输入 `https://github.com/jashanyng/UMengSDK_iOS.git`，Dependency Rule 选 “Exact Version”。
+Xcode 工程：File → Add Package Dependencies…，输入 `https://github.com/jashyng/UMengSDK_iOS.git`，Dependency Rule 选 “Exact Version”。
 
 ```swift
 import UMCommon
